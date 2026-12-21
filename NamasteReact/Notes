@@ -1,0 +1,78 @@
+Chapter 2
+
+* What is npm ?
+- npm is a package manager for JavaScript programming language. It is the default package manager for the JavaScript runtime environment Node.js. It consists of a command line client, also called npm, and an online database of public and paid-for private packages, called the npm registry.
+
+* Two types of dependency
+- Dev = use in development time only.
+- Normal = use in production time also.
+
+~ & ^ two type of versioning in npm 
+~ (Tilde) - It will install the latest patch version of the package. For example, if you specify a version like `~1.2.3`, it will install any version that is greater than or equal to `1.2.3` but less than `1.3.0`. So, it will install `1.2.4`, `1.2.5`, etc., but not `1.3.0`.
+^ (Caret) - It will install the latest minor version of the package. For example, if you specify a version like `^1.2.3`, it will install any version that is greater than or equal to `1.2.3` but less than `2.0.0`. So, it will install `1.3.0`, `1.4.0`, etc., but not `2.0.0`.  
+
+# Parcel
+
+- Dev Build
+- Local server
+- HMR- hot module replacement
+- file watching algoritham
+- caching -faster builds
+- image optimization
+- Minification - smaller bundle size
+- Bundling
+
+***** Chapter - 3 *********
+
+
+// jsx is like a HTMl like or XML-like syntax that is used in react to describe the structure and appearance of the interface. It allows developers to write HTML-like code within their JavaScript code, making it easier to create and manage UI components in a declarative way. JSX is not valid JavaScript, but it gets transpiled into regular JavaScript by tools like Babel before being executed in the browser.
+
+
+// jsx => React.ceateElement => ReactElement( js Object) => Html Rendered in the browser.
+
+// if we have to write attribute in jsx we have to use camelCase instead of lowercase.
+for example, instead of class we havbe to use className, instead of for we have to use htmlFor.
+
+# babel is transpiling our jsx code into js code so that browser can understand it. 
+# babel is also called as a transpiler or javascript compiler.
+
+// Extension i install today is 
+EsLint, Prettier, bracket pair colorizer, Better Comments.
+
+
+## React Component 
+- there are two types react components
+-- Class based component = old
+-- Function based component = new
+
+
+## What is component composition in react ?
+- Component composition is calling a component inside another component.
+
+## Chapter 3
+
+# What is Props in react
+paasing a argument to a function same as like we passing props to a component in react.
+
+# Config-driven UI
+ -- it is used in front end system design. for each region or city we need to show the offer/ discount in our in that case we design the web app or site as per the config driven UI
+
+# map
+ -- whenever we use map in react we have to use key with map logic ( it's to important )
+
+# map(ListName, index)
+ *** some people use this way - key(index) but react says it bad practice so never been use index in key 
+
+## types of export
+ -- There are two types export in react 
+ -- default export   eg: export default componentname
+ -- Named export  eg export const LOGO_URL = "fsdjcmns"
+
+
+ ## Lets get Hook [ React hooks ]
+
+-- in react hooks they are just normal javascript utility function which gives us super power 
+useState();
+useEffect();
+- Component composition is calling a component inside another component.
+

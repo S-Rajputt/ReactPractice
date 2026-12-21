@@ -1,0 +1,30 @@
+{
+  "name": "restoproject",
+  "version": "1.0.0",
+  "description": "Resto project practice",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/S-Rajputt/NamsteReact.git"
+  },
+  "author": "Sachin",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/S-Rajputt/NamsteReact/issues"
+  },
+  "homepage": "https://github.com/S-Rajputt/NamsteReact#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

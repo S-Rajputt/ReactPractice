@@ -1,0 +1,2 @@
+export const LOGO_URL = "https://cdn.logojoy.com/wp-content/uploads/2018/05/30151603/1715.png"
+export const CDN_URL = "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_1600,h_640,c_fill/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/23/a7867698-f8fa-42b4-882d-07562aa236aa_1073472.JPG"
