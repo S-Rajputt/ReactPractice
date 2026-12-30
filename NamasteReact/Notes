@@ -76,3 +76,61 @@ useState();
 useEffect();
 - Component composition is calling a component inside another component.
 
+## useState Hook
+
+## useEffect Hook
+-- if no dependecy array => useffect is called every render.
+-- if the dependecy array is empty = [] => useEffect is called on initial render only.
+-- if there is dependecy array is [btnnameReact] => called everytime btnnameReact is updated.
+
+
+## UuseRouteError Hook
+
+-- if we have to create our own error page in app so in that case we use useRouteError Hook for get the exact error details 
+it gives us error code, why it happen and what user did wrong.
+
+## Monolith and Microservices architechture
+
+## There are two ways to fetch the data from API
+
+-- load --> Api --> render --> 
+
+
+-- load -->  render --> Api --> render
+
+## What is conditional rendering 
+
+we use some condition before render the actual data on the page 
+eg shimmer effect before load the actual card on the page we create some dummy cards and render directly.
+
+
+## Whenever state variable update, react triggeres reconcilation cycles
+
+
+## What makes react so fast 
+-- React is fast mainly because it avoids unnecessary real DOM work. When state or props change, React builds a new virtual DOM, compares it with the previous one using a diffing algorithm, and updates only the parts of the real DOM that changed. It also batches multiple state updates together to reduce re-renders. On top of that, React Fiber, the reconciliation engine since React 16, splits rendering into small chunks that can be paused, resumed and prioritised, so urgent updates like typing or clicking stay responsive instead of blocking the UI."
+
+### What is the diffing algorithm
+
+The diffing algorithm is how React compares the new virtual DOM tree with the previous one to find the smallest set of changes needed in the real DOM. Comparing two trees in full is very expensive, so React uses two assumptions to make it fast:
+
+Different element types produce different trees. If an element changes from a <div> to a <span>, or from one component type to another, React removes the old tree and builds a new one. If the type is the same, React keeps the node and only updates the changed attributes or props.
+Keys identify list items. When comparing lists, React uses the key to match old and new items, so it knows which items were added, removed or moved, and doesn't rebuild the whole list.
+
+## What does "concurrent rendering" mean?
+
+Concurrent rendering means React can prepare a new UI update in the background without blocking the screen. Rendering work can be paused, resumed or even thrown away, and React can prioritise urgent updates, such as typing or clicking, over less urgent ones, such as filtering a big list. This is possible because of Fiber, which splits rendering into small units of work.
+
+Without it, a heavy update blocks the main thread and the UI freezes. With it, the interface stays responsive. In React 18 you can opt in with features like useTransition and useDeferredValue."
+
+## What is optional chaining 
+
+## What is routing in react
+
+## Link Component in react
+-- we use anchor tag to redirect on any page but it has issue with anchor tag it reload the whole page here is the link component comes into the picture it work same as anchor tag but does not reload the whole page it just refresh the page and it makes app faster. 
+
+
+## there are two types of routing in web app
+1) Client Side Routing - here we did not call any API we just witch between component eg: About us page, Contact us page
+2) Server Side Routing - when we make an API call it called as Server side routing fetch API call getting a data via API to the component  

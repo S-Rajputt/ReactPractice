@@ -1,0 +1,19 @@
+{
+  "name": "stateproject",
+  "version": "1.0.0",
+  "description": "state concept practice",
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "jest"
+  },
+  "author": "Sachin",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.2"
+  }
+}
